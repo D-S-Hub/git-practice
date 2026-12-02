@@ -1,4 +1,4 @@
 # git-practice
 このリポジトリはGit動画講座用です．
 ローカルリポで変更
-no-fast-forward ブランチで変更2回目
+mainブランチで変更(コンフリクト発生)
